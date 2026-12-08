@@ -9,7 +9,7 @@ features:
     note: ane driver bound to 26bc04000.ane (H13), /dev/accel/accel0 present (wedged=0,
       power_state=suspended), 0 kernel errors; device-level check only, no inference
       run
-    state: working
+    state: partial
   battery:
     aura: 1.0.0b20
     by: Yasuno-5555
@@ -35,8 +35,8 @@ features:
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j313/20261208-board-rows.log
     kernel: f5f6446c
     note: default cmdline, Startup finished in 251ms (kernel) + 22.342s (initrd) +
-      8.568s (userspace) = 31.163s , Enforcing, 0 failed units, taint 4; stub 13.5,
-      aura 1.0.0b20-gfaaeed17
+      8.568s (userspace) = 31.163s , Enforcing, 0 failed units, taint 4 (kvm non-architectural
+      vgic); stub 13.5, aura 1.0.0b20-gfaaeed17
     state: working
   cpu-info:
     aura: 1.0.0b20
@@ -100,7 +100,7 @@ features:
     kernel: f5f6446c
     note: Apple SPI Keyboard and Apple SPI Trackpad bound via apple-spi in active
       KDE Plasma Wayland session (haptic Force Click not separately exercised)
-    state: working
+    state: partial
   jpeg:
     aura: 1.0.0b20
     by: Yasuno-5555
@@ -186,7 +186,7 @@ features:
     kernel: f5f6446c
     note: AVD via GStreamer v4l2slh264dec (libopenh264, 30/30 frames) and v4l2slvp9dec
       (libvpx-vp9, 30/30 frames) bit-exact vs software decode (HEVC not exercised)
-    state: working
+    state: partial
   wifi:
     aura: 1.0.0b20
     by: Yasuno-5555

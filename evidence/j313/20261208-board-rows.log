@@ -13,6 +13,7 @@ mesa-aurora-vulkan-drivers-26.3.0-40.fc45.aurora.aarch64
 speakerguardd-v2-1.0.0~alpha.2-0.71.20261207gitc147e6f6b276.fc45.aarch64
 cmdline=BOOT_IMAGE=(hd0,gpt5)/vmlinuz-7.3.0-56.fc45.aurora.aarch64 root=UUID=<uuid> ro rootflags=subvol=root rhgb quiet loglevel=3 rd.udev.log_level=3 systemd.show_status=auto rootflags=subvol=root
 taint=4
+taint_source=[    0.044731] kvm [1]: Non-architectural vgic, tainting kernel
 Startup finished in 251ms (kernel) + 22.342s (initrd) + 8.568s (userspace) = 31.163s 
 graphical.target reached after 8.228s in userspace.
 SELinux=Enforcing
